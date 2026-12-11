@@ -1,0 +1,447 @@
+{
+  "version": 1,
+  "name": "WaveMakers AROVA 2026 Twin-Hull Catamaran",
+  "hull": {
+    "template": "cruise",
+    "LOA": 23.7,
+    "BOA": 23.1,
+    "depth": 11.4,
+    "designDraft": 4.36,
+    "designSpeedKn": 14.0,
+    "parsonsK": 0.035
+  },
+  "decks": [
+    {
+      "id": "D1",
+      "name": "Deck 1: Pontoon Machinery & Voids",
+      "z": 1.5
+    },
+    {
+      "id": "D2",
+      "name": "Deck 2: Main Bridge & Cargo Deck",
+      "z": 4.5
+    },
+    {
+      "id": "D3",
+      "name": "Deck 3: Navigation Bridge & Muster",
+      "z": 8.5
+    }
+  ],
+  "bulkheadDeckId": "D2",
+  "spaces": [
+    {
+      "id": "port_motor",
+      "name": "Port Electric Thruster Bay",
+      "type": "engine_room",
+      "deckId": "D1",
+      "xCentre": 4.0,
+      "yCentre": 6.5,
+      "length": 4.0,
+      "breadth": 4.0,
+      "persons": 1
+    },
+    {
+      "id": "port_void_aft",
+      "name": "Port Buoyancy Void Aft",
+      "type": "void",
+      "deckId": "D1",
+      "xCentre": 9.0,
+      "yCentre": 6.5,
+      "length": 6.0,
+      "breadth": 4.0,
+      "persons": 0
+    },
+    {
+      "id": "port_ballast",
+      "name": "Port Ballast Tank",
+      "type": "tank",
+      "deckId": "D1",
+      "xCentre": 14.0,
+      "yCentre": 6.5,
+      "length": 4.0,
+      "breadth": 4.0,
+      "persons": 0,
+      "tank": {
+        "content": "ballast",
+        "fillPct": 50
+      }
+    },
+    {
+      "id": "port_void_fwd",
+      "name": "Port Collision Void Bow",
+      "type": "void",
+      "deckId": "D1",
+      "xCentre": 19.0,
+      "yCentre": 6.5,
+      "length": 6.0,
+      "breadth": 4.0,
+      "persons": 0
+    },
+    {
+      "id": "stbd_motor",
+      "name": "Starboard Electric Thruster Bay",
+      "type": "engine_room",
+      "deckId": "D1",
+      "xCentre": 4.0,
+      "yCentre": -6.5,
+      "length": 4.0,
+      "breadth": 4.0,
+      "persons": 1
+    },
+    {
+      "id": "stbd_void_aft",
+      "name": "Starboard Buoyancy Void Aft",
+      "type": "void",
+      "deckId": "D1",
+      "xCentre": 9.0,
+      "yCentre": -6.5,
+      "length": 6.0,
+      "breadth": 4.0,
+      "persons": 0
+    },
+    {
+      "id": "stbd_ballast",
+      "name": "Starboard Ballast Tank",
+      "type": "tank",
+      "deckId": "D1",
+      "xCentre": 14.0,
+      "yCentre": -6.5,
+      "length": 4.0,
+      "breadth": 4.0,
+      "persons": 0,
+      "tank": {
+        "content": "ballast",
+        "fillPct": 50
+      }
+    },
+    {
+      "id": "stbd_void_fwd",
+      "name": "Starboard Collision Void Bow",
+      "type": "void",
+      "deckId": "D1",
+      "xCentre": 19.0,
+      "yCentre": -6.5,
+      "length": 6.0,
+      "breadth": 4.0,
+      "persons": 0
+    },
+    {
+      "id": "stair_port",
+      "name": "Port Access & Escape Trunk",
+      "type": "stairwell",
+      "deckId": "D1",
+      "xCentre": 7.0,
+      "yCentre": 5.75,
+      "length": 2.0,
+      "breadth": 2.5,
+      "persons": 0,
+      "topDeckId": "D3",
+      "stair": {
+        "widthMm": 900,
+        "orientation": "fore-aft",
+        "handrailsBothSides": true,
+        "flightsPerDeck": 1
+      }
+    },
+    {
+      "id": "stair_stbd",
+      "name": "Starboard Access & Escape Trunk",
+      "type": "stairwell",
+      "deckId": "D1",
+      "xCentre": 7.0,
+      "yCentre": -5.75,
+      "length": 2.0,
+      "breadth": 2.5,
+      "persons": 0,
+      "topDeckId": "D3",
+      "stair": {
+        "widthMm": 900,
+        "orientation": "fore-aft",
+        "handrailsBothSides": true,
+        "flightsPerDeck": 1
+      }
+    },
+    {
+      "id": "cargo_hold",
+      "name": "WaveMakers Modular Cargo Bay",
+      "type": "store",
+      "deckId": "D2",
+      "xCentre": 12.0,
+      "yCentre": 0.0,
+      "length": 9.6,
+      "breadth": 8.4,
+      "persons": 0
+    },
+    {
+      "id": "battery_bay",
+      "name": "Battery & BMS Power Room",
+      "type": "engine_room",
+      "deckId": "D2",
+      "xCentre": 5.1,
+      "yCentre": 0.0,
+      "length": 4.2,
+      "breadth": 8.4,
+      "persons": 1
+    },
+    {
+      "id": "d2_corr_port",
+      "name": "Port Main Deck Fairway",
+      "type": "corridor",
+      "deckId": "D2",
+      "xCentre": 10.0,
+      "yCentre": 5.7,
+      "length": 14.0,
+      "breadth": 3.0,
+      "persons": 0
+    },
+    {
+      "id": "d2_corr_stbd",
+      "name": "Starboard Main Deck Fairway",
+      "type": "corridor",
+      "deckId": "D2",
+      "xCentre": 10.0,
+      "yCentre": -5.7,
+      "length": 14.0,
+      "breadth": 3.0,
+      "persons": 0
+    },
+    {
+      "id": "d2_cross_corr",
+      "name": "Aft Transverse Service Passage",
+      "type": "corridor",
+      "deckId": "D2",
+      "xCentre": 4.0,
+      "yCentre": 0.0,
+      "length": 2.0,
+      "breadth": 8.4,
+      "persons": 0
+    },
+    {
+      "id": "nav_bridge",
+      "name": "Navigation & Telemetry Bridge",
+      "type": "public",
+      "deckId": "D3",
+      "xCentre": 13.0,
+      "yCentre": 0.0,
+      "length": 6.0,
+      "breadth": 8.0,
+      "persons": 2
+    },
+    {
+      "id": "muster_deck",
+      "name": "Central Muster & Assembly Station",
+      "type": "muster_station",
+      "deckId": "D3",
+      "xCentre": 7.0,
+      "yCentre": 0.0,
+      "length": 6.0,
+      "breadth": 8.0,
+      "persons": 4
+    },
+    {
+      "id": "d3_corr_port",
+      "name": "Port Bridge Access Passage",
+      "type": "corridor",
+      "deckId": "D3",
+      "xCentre": 8.0,
+      "yCentre": 5.5,
+      "length": 8.0,
+      "breadth": 3.0,
+      "persons": 0
+    },
+    {
+      "id": "d3_corr_stbd",
+      "name": "Starboard Bridge Access Passage",
+      "type": "corridor",
+      "deckId": "D3",
+      "xCentre": 8.0,
+      "yCentre": -5.5,
+      "length": 8.0,
+      "breadth": 3.0,
+      "persons": 0
+    }
+  ],
+  "doors": [
+    {
+      "id": "door1",
+      "deckId": "D1",
+      "x": 6.0,
+      "y": 5.75,
+      "widthMm": 900
+    },
+    {
+      "id": "door2",
+      "deckId": "D1",
+      "x": 6.0,
+      "y": -5.75,
+      "widthMm": 900
+    },
+    {
+      "id": "door3",
+      "deckId": "D2",
+      "x": 5.0,
+      "y": 0.0,
+      "widthMm": 900
+    },
+    {
+      "id": "door4",
+      "deckId": "D2",
+      "x": 12.0,
+      "y": 4.2,
+      "widthMm": 1200
+    },
+    {
+      "id": "door5",
+      "deckId": "D2",
+      "x": 12.0,
+      "y": -4.2,
+      "widthMm": 1200
+    },
+    {
+      "id": "door6",
+      "deckId": "D2",
+      "x": 7.0,
+      "y": 4.5,
+      "widthMm": 900
+    },
+    {
+      "id": "door7",
+      "deckId": "D2",
+      "x": 7.0,
+      "y": -4.5,
+      "widthMm": 900
+    },
+    {
+      "id": "door8",
+      "deckId": "D2",
+      "x": 4.0,
+      "y": 4.2,
+      "widthMm": 900
+    },
+    {
+      "id": "door9",
+      "deckId": "D2",
+      "x": 4.0,
+      "y": -4.2,
+      "widthMm": 900
+    },
+    {
+      "id": "door10",
+      "deckId": "D3",
+      "x": 7.0,
+      "y": 4.5,
+      "widthMm": 900
+    },
+    {
+      "id": "door11",
+      "deckId": "D3",
+      "x": 7.0,
+      "y": -4.5,
+      "widthMm": 900
+    },
+    {
+      "id": "door12",
+      "deckId": "D3",
+      "x": 7.0,
+      "y": 4.0,
+      "widthMm": 1000
+    },
+    {
+      "id": "door13",
+      "deckId": "D3",
+      "x": 7.0,
+      "y": -4.0,
+      "widthMm": 1000
+    },
+    {
+      "id": "door14",
+      "deckId": "D3",
+      "x": 10.0,
+      "y": 0.0,
+      "widthMm": 1000
+    }
+  ],
+  "bulkheads": [
+    {
+      "id": "wt1",
+      "kind": "watertight",
+      "x": 2.0,
+      "rating": "A-0"
+    },
+    {
+      "id": "wt2",
+      "kind": "watertight",
+      "x": 6.0,
+      "rating": "A-60"
+    },
+    {
+      "id": "wt3",
+      "kind": "watertight",
+      "x": 12.0,
+      "rating": "A-0"
+    },
+    {
+      "id": "wt4",
+      "kind": "watertight",
+      "x": 16.0,
+      "rating": "A-0"
+    },
+    {
+      "id": "wt5",
+      "kind": "watertight",
+      "x": 20.0,
+      "rating": "A-60"
+    },
+    {
+      "id": "mvz1",
+      "kind": "fire_zone",
+      "x": 10.0,
+      "rating": "A-60"
+    }
+  ],
+  "lsa": [
+    {
+      "id": "lr_port",
+      "kind": "liferaft",
+      "deckId": "D3",
+      "x": 8.0,
+      "y": 7.5,
+      "capacity": 10,
+      "massT": 0.15
+    },
+    {
+      "id": "lr_stbd",
+      "kind": "liferaft",
+      "deckId": "D3",
+      "x": 8.0,
+      "y": -7.5,
+      "capacity": 10,
+      "massT": 0.15
+    }
+  ],
+  "divisions": {
+    "battery_bay::d2_cross_corr": "A-60",
+    "battery_bay::cargo_hold": "A-60",
+    "port_motor::port_void_aft": "A-60",
+    "stbd_motor::stbd_void_aft": "A-60",
+    "nav_bridge::muster_deck": "A-30"
+  },
+  "loading": {
+    "lightshipOverride": 380.0,
+    "deadweight": {
+      "massT": 246.0,
+      "lcg": 11.8,
+      "kg": 4.2
+    },
+    "personMassKg": 85
+  },
+  "people": {
+    "passengers": 0,
+    "crew": 4
+  },
+  "evacuation": {
+    "scenario": "day",
+    "embarkLaunchMin": 15,
+    "roRo": false
+  }
+}
