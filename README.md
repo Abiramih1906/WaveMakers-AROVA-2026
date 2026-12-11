@@ -140,3 +140,10 @@ python3 -m http.server 8080
 ```
 
 Or open the live deployment directly: **https://abiramih1906.github.io/WaveMakers-AROVA-2026/**
+
+---
+
+## Copyright & License
+
+Copyright (c) 2026 Team WaveMakers (Abirami Hariharan, Mehjabin, and Minh Nhat Hoang). **All rights reserved.**  
+Publicly visible for portfolio and demonstration purposes only — see [LICENSE](./LICENSE).
